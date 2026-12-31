@@ -1,0 +1,393 @@
+
+
+<!DOCTYPE html>
+
+<html lang="th">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy New Year 2027 ♡</title>
+
+<style>
+
+* {
+
+  box-sizing: border-box;
+
+}
+
+body {
+
+  margin: 0;
+
+  padding: 20px;
+
+  background: #f5e9dc;
+
+  font-family: Georgia, serif;
+
+  color: #765b50;
+
+  text-align: center;
+
+}
+
+.page {
+
+  display: none;
+
+  max-width: 430px;
+
+  min-height: 75vh;
+
+  margin: 20px auto;
+
+  padding: 35px 22px;
+
+  background: #fffaf2;
+
+  border: 2px solid #d9bca8;
+
+  border-radius: 22px;
+
+  box-shadow: 0 5px 20px #b99a8833;
+
+}
+
+.page.active {
+
+  display: block;
+
+}
+
+h1 {
+
+  color: #bd7e88;
+
+  font-size: 28px;
+
+}
+
+h2 {
+
+  color: #a87975;
+
+}
+
+p {
+
+  line-height: 1.9;
+
+}
+
+button {
+
+  background: #d99ca5;
+
+  color: white;
+
+  border: none;
+
+  padding: 13px 23px;
+
+  border-radius: 25px;
+
+  font-size: 16px;
+
+  margin-top: 15px;
+
+  cursor: pointer;
+
+}
+
+input {
+
+  padding: 13px;
+
+  border: 1px solid #d9bca8;
+
+  border-radius: 12px;
+
+  text-align: center;
+
+  font-size: 18px;
+
+  width: 80%;
+
+}
+
+.emoji {
+
+  font-size: 55px;
+
+  margin: 20px;
+
+}
+
+.small {
+
+  color: #b58c86;
+
+  font-size: 13px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+
+<section class="page active" id="page1">
+
+  <div class="emoji">🧸 🎀 🌷</div>
+
+  <h1>HAPPY NEW YEAR</h1>
+
+  <h2>2027 ♡</h2>
+
+  <p>A little gift for someone special</p>
+
+  <p>Dear ปรายฟ้า 💗</p>
+
+  <p>Made with love by NAMWAN</p>
+
+  <button onclick="showPage('page2')">
+
+    เปิดของขวัญ ♡
+
+  </button>
+
+</section>
+
+<!-- PAGE 2 -->
+
+<section class="page" id="page2">
+
+  <div class="emoji">🔐 💌</div>
+
+  <h1>Secret Password</h1>
+
+  <p>ใส่รหัสลับของเราสองคนนะ</p>
+
+  <input id="password" type="password"
+
+         placeholder="ใส่รหัส 4 หลัก">
+
+  <br>
+
+  <button onclick="checkPassword()">
+
+    เปิดรหัส ♡
+
+  </button>
+
+  <p id="error" style="color:#c66"></p>
+
+</section>
+
+<!-- PAGE 3 -->
+
+<section class="page" id="page3">
+
+  <div class="emoji">🎁 💗 🧸</div>
+
+  <h1>A Little Gift</h1>
+
+  <p>ยินดีต้อนรับเข้าสู่ของขวัญเล็ก ๆ ของเรานะ</p>
+
+  <p>ตั้งใจทำให้เธอเลย ♡</p>
+
+  <button onclick="showPage('page4')">ไปต่อ ♡</button>
+
+</section>
+
+<!-- PAGE 4 -->
+
+<section class="page" id="page4">
+
+  <div class="emoji">💌 🌷</div>
+
+  <h1>Memory Stamps</h1>
+
+  <p>ทุกความทรงจำของเรา</p>
+
+  <p>ล้วนเป็นสิ่งที่มีความหมาย</p>
+
+  <p>ขอบคุณที่มีเธออยู่ตรงนี้นะ</p>
+
+  <button onclick="showPage('page5')">ไปต่อ ♡</button>
+
+</section>
+
+<!-- PAGE 5 -->
+
+<section class="page" id="page5">
+
+  <div class="emoji">📷 💕</div>
+
+  <h1>Our Photo Album</h1>
+
+  <p>รวมรูปความทรงจำของเรา</p>
+
+  <p>รูปคู่ของเราจะอยู่ตรงนี้นะ ♡</p>
+
+  <div style="font-size:65px">🖼️</div>
+
+  <button onclick="showPage('page6')">ไปต่อ ♡</button>
+
+</section>
+
+<!-- PAGE 6 -->
+
+<section class="page" id="page6">
+
+  <div class="emoji">🌸 🧸</div>
+
+  <h1>Our Memories</h1>
+
+  <p>ไม่ว่าจะเป็นวันธรรมดา</p>
+
+  <p>หรือวันที่แสนพิเศษ</p>
+
+  <p>ทุกวันที่มีเธอก็มีความหมาย</p>
+
+  <button onclick="showPage('page7')">ไปต่อ ♡</button>
+
+</section>
+
+<!-- PAGE 7 -->
+
+<section class="page" id="page7">
+
+  <div class="emoji">💗 ✉️</div>
+
+  <h1>A Letter for You</h1>
+
+  <p>ถึงปรายฟ้า</p>
+
+  <p>ขอบคุณที่เป็นรอยยิ้มและความสุขของกันนะ</p>
+
+  <p>อยากมีความทรงจำดี ๆ กับเธออีกเยอะเลย</p>
+
+  <button onclick="showPage('page8')">ไปต่อ ♡</button>
+
+</section>
+
+<!-- PAGE 8 -->
+
+<section class="page" id="page8">
+
+  <div class="emoji">📸 🎀 🧸</div>
+
+  <h1>Our Photobooth</h1>
+
+  <p>มาถ่ายรูปเก็บความทรงจำกันนะ ♡</p>
+
+  <div style="font-size:65px">📷 💗 📷</div>
+
+  <p>รอใส่รูปคู่ของเราตรงนี้นะ</p>
+
+  <button onclick="showPage('page9')">ไปต่อ ♡</button>
+
+</section>
+
+<!-- PAGE 9 -->
+
+<section class="page" id="page9">
+
+  <div class="emoji">🏮 ✨ 🌙</div>
+
+  <h1>New Year Lantern</h1>
+
+  <p>My Wish for You ♡</p>
+
+  <p>ขอให้ปรายฟ้ามีความสุขในทุก ๆ วัน</p>
+
+  <p>มีรอยยิ้มเยอะ ๆ และสมหวังในสิ่งที่ตั้งใจ</p>
+
+  <button onclick="showPage('page10')">ไปต่อ ♡</button>
+
+</section>
+
+<!-- PAGE 10 -->
+
+<section class="page" id="page10">
+
+  <div class="emoji">🎆 🎀 🧸</div>
+
+  <h1>HAPPY NEW YEAR</h1>
+
+  <h2>2027 ♡</h2>
+
+  <p>ถึงปรายฟ้า</p>
+
+  <p>
+
+    ขอบคุณที่เข้ามาเป็นส่วนหนึ่งในชีวิตนะ<br>
+
+    ขอให้ปีใหม่นี้มีแต่เรื่องดี ๆ<br>
+
+    ขอให้เรามีความสุขและอยู่ข้างกันไปนาน ๆ
+
+  </p>
+
+  <h2>รักเธอนะ ♡</h2>
+
+  <p>From NAMWAN 💗</p>
+
+  <button onclick="showPage('page1')">
+
+    กลับไปหน้าแรก
+
+  </button>
+
+</section>
+
+<script>
+
+function showPage(id) {
+
+  document.querySelectorAll('.page').forEach(function(page) {
+
+    page.classList.remove('active');
+
+  });
+
+  document.getElementById(id).classList.add('active');
+
+  window.scrollTo(0, 0);
+
+}
+
+function checkPassword() {
+
+  const password = document.getElementById('password').value;
+
+  if (password === '2909') {
+
+    document.getElementById('error').textContent = '';
+
+    showPage('page3');
+
+  } else {
+
+    document.getElementById('error').textContent =
+
+      'รหัสยังไม่ถูกนะ ลองอีกครั้ง 💗';
+
+  }
+
+}
+
+</script>
+
+</body>
+
+</html>
